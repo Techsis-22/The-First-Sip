@@ -16,7 +16,7 @@ An interactive concept site: open the can, pour the glass, take the sip. Made by
 
 - **One continuous picture.** Three photos and two pour clips, all on black, are joined by one moving camera. There is no 3D model.
 - **140 pour frames** (70 on a phone). A tiny version of the pour loads first for slow connections. Only the frames near your scroll position are kept ready, so the page stays light on a phone.
-- **Plain HTML, CSS and JavaScript.** No framework. I set the direction and built it with AI tools.
+- **Plain HTML, CSS and JavaScript.** No framework.
 - **Checked at 28 points of the scroll.** On computer and phone sizes, and with reduced motion, for readable text and errors.
 
 ## Things to know
