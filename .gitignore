@@ -1,0 +1,9 @@
+BRIEF.md
+PROGRESS.md
+source/
+.netlify/
+lab/*
+!lab/check.mjs
+!lab/slow.mjs
+!lab/serve.mjs
+!lab/package.json

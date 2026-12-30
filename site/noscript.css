@@ -1,0 +1,4 @@
+/* Without JavaScript the page is a plain, readable story. */
+.stage { position: static; height: auto; }
+.track, canvas, .shade, .sound, #crack, #again { display: none; }
+.copy { position: static; opacity: 1; visibility: visible; transform: none; padding: 3rem var(--gutter); max-width: none; }
