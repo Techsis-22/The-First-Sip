@@ -4,7 +4,7 @@ An interactive concept site: open the can, pour the glass, take the sip. Made by
 
 ![A cold, wet Coca-Cola can beside the word Thirsty?](cover.jpg)
 
-**[Open the live site](https://first-sip-jacobjoy.netlify.app)**
+**[Open the live site](https://techsis-22.github.io/The-First-Sip)**
 
 ## What you do
 
